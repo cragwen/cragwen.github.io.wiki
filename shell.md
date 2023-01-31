@@ -1,5 +1,6 @@
 进程
 - ps
+- pgrep
 - htop
 - kill
 - pkill
