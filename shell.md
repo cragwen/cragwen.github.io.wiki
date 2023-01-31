@@ -5,4 +5,6 @@
 - pkill
 
 终端
+- w
+- who
 - tty
