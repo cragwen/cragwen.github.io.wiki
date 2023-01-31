@@ -3,3 +3,6 @@
 - htop
 - kill
 - pkill
+
+终端
+- tty
