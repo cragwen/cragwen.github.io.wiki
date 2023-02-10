@@ -9,3 +9,6 @@
 - w
 - who
 - tty
+
+控制语法
+for file in $(find /data/ | grep \\.db); do cp $file 14777/.; done
