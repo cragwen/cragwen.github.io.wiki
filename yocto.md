@@ -6,3 +6,5 @@ repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-kirkstone -m i
 
 MACHINE=imx6sllevk DISTRO=fsl-imx-fb source ./imx-setup-release.sh -b build-imx6
 
+bitbake core-image-minimal
+
